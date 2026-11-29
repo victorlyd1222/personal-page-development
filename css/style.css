@@ -1244,3 +1244,47 @@ footer {
     height: auto;
     background: #000000;
 }
+
+/* CONTACT SECTION */
+
+.contact-section {
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 40px;
+    background: #080808;
+    border-top: 1px solid #39FF14;
+}
+
+.contact-section h2 {
+    color: #39FF14;
+    font-size: 32px;
+    text-shadow: 0 0 10px #39FF14;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links a {
+    color: #39FF14;
+    border: 1px solid #39FF14;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #39FF14;
+    color: #000000;
+    box-shadow: 0 0 15px #39FF14;
+}
